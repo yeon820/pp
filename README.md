@@ -204,7 +204,7 @@
     <td align="center"><img src="https://github.com/yeon820.png" width="100" height="100"/></td>
     <td align="center"><img src="https://github.com/seongffm.png" width="100" height="100"/></td>
     <td align="center"><img src="https://github.com/DOAAAAAAAAAA.png" width="100" height="100"/></td>
-    <td align="center"><img src="https://github.com/dd0nw.png" width="100" height="100"/></td>
+    <td align="center"><img src="https://github.com/ghost.png" width="100" height="100"/></td>
     <td align="center"><img src="https://github.com/taeeun-park.png" width="100" height="100"/></td>
   </tr>
   <tr>
@@ -225,7 +225,7 @@
     <td align="center"><a href="https://github.com/yeon820" target='_blank'>github</a></td>
     <td align="center"><a href="https://github.com/seongffm" target='_blank'>github</a></td>
     <td align="center"><a href="https://github.com/DOAAAAAAAAAA" target='_blank'>github</a></td>
-    <td align="center"><a href="https://github.com/dd0nw" target='_blank'>github</a></td>
+    <td align="center">-</td>
     <td align="center"><a href="https://github.com/taeeun-park" target='_blank'>github</a></td>
   </tr>
 </table>
