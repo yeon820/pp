@@ -7,12 +7,12 @@
 <br>
 
 ## 📅 프로젝트 기간 
-2022.06.24 ~ 2024.08.22 (9주)
+2024.06.24 ~ 2024.08.22 (9주)
 <br>
 
 ## ⚙ 개발 환경
 - Arduino
-- Python?
+- Jupyter Notebook
 - Flutter
 - Node.js v20.12.0
 
@@ -20,7 +20,7 @@
 <table>
   <tr>
     <td align="center">
-      <b>EXP32 C3</b>
+      <b>ESP32 C3</b>
     </td>
     <td align="center">
       <b>ADS1292R</b>
@@ -201,11 +201,11 @@
 ## 👨‍👩‍👦‍👦 팀원 역할
 <table>
   <tr>
-    <td align="center"><img src="https://item.kakaocdn.net/do/fd49574de6581aa2a91d82ff6adb6c0115b3f4e3c2033bfd702a321ec6eda72c" width="100" height="100"/></td>
-    <td align="center"><img src="https://mb.ntdtv.kr/assets/uploads/2019/01/Screen-Shot-2019-01-08-at-4.31.55-PM-e1546932545978.png" width="100" height="100"/></td>
-    <td align="center"><img src="https://mblogthumb-phinf.pstatic.net/20160127_177/krazymouse_1453865104404DjQIi_PNG/%C4%AB%C4%AB%BF%C0%C7%C1%B7%BB%C1%EE_%B6%F3%C0%CC%BE%F0.png?type=w2" width="100" height="100"/></td>
-    <td align="center"><img src="https://i.pinimg.com/236x/ed/bb/53/edbb53d4f6dd710431c1140551404af9.jpg" width="100" height="100"/></td>
-    <td align="center"><img src="https://pbs.twimg.com/media/B-n6uPYUUAAZSUx.png" width="100" height="100"/></td>
+    <td align="center"><img src="https://github.com/yeon820.png" width="100" height="100"/></td>
+    <td align="center"><img src="https://github.com/seongffm.png" width="100" height="100"/></td>
+    <td align="center"><img src="https://github.com/DOAAAAAAAAAA.png" width="100" height="100"/></td>
+    <td align="center"><img src="https://github.com/dd0nw.png" width="100" height="100"/></td>
+    <td align="center"><img src="https://github.com/taeeun-park.png" width="100" height="100"/></td>
   </tr>
   <tr>
     <td align="center"><strong>김가연</strong></td>
@@ -233,12 +233,18 @@
 ## 🤾‍♂️ 트러블슈팅
  
 * 문제1<br>
+  Node.js 서버와 Oracle DB 연결 실패
+  사용한 oracledb 6.x는 기본 Thin 모드가 Oracle 12.1 이상만 지원해, Oracle 11g에 연결되지 않음
+  -> Oracle Instant Client 11.2를 설치하고 initOracleClient({ libDir })로 Thick 모드를 켜서 해결
+
+
+* 문제2<br>
  I2C 통신 오류
  내부 풀업 저항이 충분하지 않아 I2C 통신 오류 발생
  -> SDA와 SCL핀에 4.9KΩ저항을 VCC에 연결하여 외부 풀업 저항을 구성 
 
 
-* 문제2<br>
+* 문제3<br>
   메모리 오버플로우
   심전도 신호와 같은 큰 데이터 특징 추출시 메모리 용량 초과로 인한 세션 종료
    -> 사용하지 않는 변수에 할당된 메모리를 gc.collect()함수를 사용해 문제 해결
